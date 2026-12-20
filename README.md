@@ -268,3 +268,7 @@ This first builds and runs `tests\test_core.cpp` (171 checks), then produces `di
 - The 1.0.2.1 FUNCTION table, training timers and game script logic were analysed from the GTA VI 1.0.2.1 decompiled scripts (LeonidaPedia's OpenRage script listing).
 
 This mod is not affiliated with Rockstar Games, Take-Two, or the VODKA project. Use a legitimate copy of the game.
+
+---
+
+PortWatch repository verification: portwatch-verify-0e31679fogs1
