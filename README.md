@@ -13,7 +13,7 @@
 
 ## 中文
 
-一个给 **Windows + VODKA + GTA VI 1.0.2.1（Xbox Series 版）** 用的原生 mod：解压到 VODKA 的 `mods` 文件夹即可，**不需要 VISE**。
+一个给 **Windows + VODKA + GTA VI 1.0.2.1（Xbox Series 版）** 用的原生 mod：把压缩包解压后，把里面的文件直接放进 VODKA 的 `mods` 文件夹即可（**不要多套一层子文件夹**），**不需要 VISE**。
 
 - **属性获取倍率**：自定义 Strength、Cardio、Focus 的训练进度倍率。
 - **不衰退开关**（v1.2.0+）：开启后，Strength（最大生命值）和 Cardio（最大体力）不会因为错过 workout window 或长期不训练而掉进度、掉等级、掉最大生命值/体力。Focus 在原版就不衰退。
@@ -22,8 +22,8 @@
 
 ### 安装
 
-1. 打开本仓库的 **Releases**，下载 `TrainingRate-VODKA-native.zip` 并解压（也可以直接使用仓库里的 `dist/vodka-native/`）。
-2. 把下面这些文件复制到 VODKA 的 `mods` 文件夹（例如 `D:\vodka\mods`）：
+1. 打开本仓库的 **Releases**，下载 `TrainingRate-VODKA-native.zip`（也可以直接使用仓库里的 `dist/vodka-native/`）。
+2. 解压后，把下面这些文件**直接**复制到 VODKA 的 `mods` 文件夹（例如 `D:\vodka\mods`）；不要在 `mods` 里多套一层 `TrainingRate-VODKA-native` 子文件夹：
    - `TrainingRate.asi`
    - `TrainingRate.ini`
    - `ViceHook.dll`
@@ -124,7 +124,7 @@ training-rate: FITNESS table key=0x072B3FF4 (Jason) type=3 (Focus) x5.00 thresho
 
 ## English
 
-A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. Unpack it into VODKA's `mods` folder; **no VISE is required**.
+A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. Extract the archive and put the files directly into VODKA's `mods` folder (do not leave them inside an extra subfolder); **no VISE is required**.
 
 - **Progress multipliers**: customise how fast Strength, Cardio and Focus earn training progress.
 - **No-decay toggle** (v1.2.0+): when enabled, Strength (max health) and Cardio (max stamina) no longer lose points, levels, or their max-health/max-stamina rewards because a workout window was missed or you stopped training. Focus never decays in the base game.
@@ -133,8 +133,8 @@ A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. Unpack it i
 
 ### Installation
 
-1. Open **Releases** in this repository, download `TrainingRate-VODKA-native.zip` and unpack it (or use `dist/vodka-native/` in the repository).
-2. Copy these files into VODKA's `mods` folder (for example `D:\vodka\mods`):
+1. Open **Releases** in this repository and download `TrainingRate-VODKA-native.zip` (or use `dist/vodka-native/` in the repository).
+2. Extract the archive, then copy these files **directly** into VODKA's `mods` folder (for example `D:\vodka\mods`); do not leave them inside an extra `TrainingRate-VODKA-native` subfolder:
    - `TrainingRate.asi`
    - `TrainingRate.ini`
    - `ViceHook.dll`

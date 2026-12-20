@@ -13,9 +13,14 @@ Progress multipliers + optional Strength/Cardio no-decay toggle
 - 仅支持 GTA VI Xbox Series 1.0.2.1；仅单人离线；不包含游戏文件。
 
 安装：
+重要：本 README.txt 和 TrainingRate.asi 所在的这一层文件，才是要放进 mods 的内容。
+把这一层的全部文件直接复制到 VODKA 的 mods 文件夹里；不要在 mods 里多保留一层
+TrainingRate-VODKA-native 子文件夹。
 1. 关闭游戏和 VODKA 启动器。
-2. 把本文件夹里的 TrainingRate.asi、TrainingRate.ini、ViceHook.dll 复制到
-   D:\vodka\mods（VODKA 的 mods 文件夹，也就是启动器 Mods 页显示的“模组文件夹”）。
+2. 把本文件夹里的全部文件（TrainingRate.asi、TrainingRate.ini、ViceHook.dll 和
+   许可证文件等）直接复制到 D:\vodka\mods（VODKA 的 mods 文件夹，也就是启动器 Mods 页
+   显示的“模组文件夹”）。如果解压后多了一层 TrainingRate-VODKA-native 文件夹，请进
+   去复制里面的文件，不要复制外层文件夹。
 3. 重新启动 VODKA，确认 Mods 页的“原生模组”开关是打开的，然后启动游戏。
    ViceHook-LICENSE.txt 和 ViceHook-NOTICE.md 也请一起保留。
    如果 mods 里已有 ViceHook.dll（例如装过 Kerosene），只保留一个。
@@ -76,9 +81,16 @@ What it does:
   are included.
 
 Installation:
+Important: the files at this level (the same folder as this README.txt and
+TrainingRate.asi) are the files that belong in mods. Copy them directly into
+VODKA's mods folder; do not leave an extra TrainingRate-VODKA-native subfolder
+inside mods.
 1. Close the game and the VODKA launcher.
-2. Copy TrainingRate.asi, TrainingRate.ini and ViceHook.dll from this folder
-   into VODKA's mods folder (for example D:\vodka\mods).
+2. Copy all files from this folder (TrainingRate.asi, TrainingRate.ini,
+   ViceHook.dll and the licence files) directly into VODKA's mods folder
+   (for example D:\vodka\mods). If your extractor produced an extra
+   TrainingRate-VODKA-native folder, copy the files inside it instead, not the
+   outer folder.
 3. Restart VODKA, make sure the Native mods switch is on, then start the game.
    Keep ViceHook-LICENSE.txt and ViceHook-NOTICE.md with the files.
    If a ViceHook.dll already exists in mods (e.g. from Kerosene), keep only one.
