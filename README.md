@@ -13,7 +13,12 @@
 
 ## 中文
 
-一个给 **Windows + VODKA + GTA VI 1.0.2.1（Xbox Series 版）** 用的原生 mod：把压缩包解压后，把里面的文件直接放进 VODKA 的 `mods` 文件夹即可（**不要多套一层子文件夹**），**不需要 VISE**。
+这是给 **Windows + VODKA + GTA VI 1.0.2.1（Xbox Series 版）** 用的原生 mod。**正确的安装位置是 VODKA 安装目录下的 mods 文件夹**（例如 `D:\vodka\mods`）：把压缩包解压后，把里面的文件直接放进这个 mods 文件夹。
+
+- **不要**放进 VODKA 根目录（例如 `D:\vodka`）。
+- **不要**在 mods 里再多套一层文件夹（不要变成 `D:\vodka\mods\TrainingRate-VODKA-native\TrainingRate.asi`）。
+
+**不需要 VISE。**
 
 - **属性获取倍率**：自定义 Strength、Cardio、Focus 的训练进度倍率。
 - **不衰退开关**（v1.2.0+）：开启后，Strength（最大生命值）和 Cardio（最大体力）不会因为错过 workout window 或长期不训练而掉进度、掉等级、掉最大生命值/体力。Focus 在原版就不衰退。
@@ -23,11 +28,25 @@
 ### 安装
 
 1. 打开本仓库的 **Releases**，下载 `TrainingRate-VODKA-native.zip`（也可以直接使用仓库里的 `dist/vodka-native/`）。
-2. 解压后，把下面这些文件**直接**复制到 VODKA 的 `mods` 文件夹（例如 `D:\vodka\mods`）；不要在 `mods` 里多套一层 `TrainingRate-VODKA-native` 子文件夹：
+2. 解压后，把下面这些文件**直接**复制到 VODKA 安装目录下的 `mods` 模组文件夹（例如 `D:\vodka\mods`）：
    - `TrainingRate.asi`
    - `TrainingRate.ini`
    - `ViceHook.dll`
    - `ViceHook-LICENSE.txt`、`ViceHook-NOTICE.md`（许可要求保留）
+   
+   放好后的目录结构应该是这样（`D:\vodka\mods` 只是一例）：
+
+   ```text
+   D:\vodka\mods\
+   ├─ TrainingRate.asi
+   ├─ TrainingRate.ini
+   ├─ ViceHook.dll
+   ├─ ViceHook-LICENSE.txt
+   ├─ ViceHook-NOTICE.md
+   └─ ...
+   ```
+
+   不要在 `mods` 里保留外层 `TrainingRate-VODKA-native` 文件夹。也可以在 VODKA 启动器的 Mods 页面点“打开文件夹”，那里打开的就是正确的 `mods` 文件夹。
 3. 重新启动 VODKA，确认 Mods 页的 **原生模组** 开关是打开的，然后启动游戏。
 
 如果 `mods` 里已经有一个 `ViceHook.dll`（例如装过 Kerosene），**只保留一个**；其余文件照常放。不要同时安装 VISE 版和 VODKA 原生版。
@@ -124,7 +143,12 @@ training-rate: FITNESS table key=0x072B3FF4 (Jason) type=3 (Focus) x5.00 thresho
 
 ## English
 
-A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. Extract the archive and put the files directly into VODKA's `mods` folder (do not leave them inside an extra subfolder); **no VISE is required**.
+A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. **The correct destination is the mods folder inside your VODKA installation** (for example `D:\vodka\mods`): extract the archive and put its files directly into that mods folder.
+
+- **Do not** put them in the VODKA root folder (for example `D:\vodka`).
+- **Do not** add another subfolder inside mods (do not end up with `D:\vodka\mods\TrainingRate-VODKA-native\TrainingRate.asi`).
+
+**No VISE is required.**
 
 - **Progress multipliers**: customise how fast Strength, Cardio and Focus earn training progress.
 - **No-decay toggle** (v1.2.0+): when enabled, Strength (max health) and Cardio (max stamina) no longer lose points, levels, or their max-health/max-stamina rewards because a workout window was missed or you stopped training. Focus never decays in the base game.
@@ -134,11 +158,25 @@ A native mod for **Windows + VODKA + GTA VI 1.0.2.1 (Xbox Series)**. Extract the
 ### Installation
 
 1. Open **Releases** in this repository and download `TrainingRate-VODKA-native.zip` (or use `dist/vodka-native/` in the repository).
-2. Extract the archive, then copy these files **directly** into VODKA's `mods` folder (for example `D:\vodka\mods`); do not leave them inside an extra `TrainingRate-VODKA-native` subfolder:
+2. Extract the archive, then copy these files **directly** into the `mods` folder inside your VODKA installation (for example `D:\vodka\mods`):
    - `TrainingRate.asi`
    - `TrainingRate.ini`
    - `ViceHook.dll`
    - `ViceHook-LICENSE.txt`, `ViceHook-NOTICE.md` (required by the licence)
+
+   The resulting layout should look like this (`D:\vodka\mods` is just an example):
+
+   ```text
+   D:\vodka\mods\
+   ├─ TrainingRate.asi
+   ├─ TrainingRate.ini
+   ├─ ViceHook.dll
+   ├─ ViceHook-LICENSE.txt
+   ├─ ViceHook-NOTICE.md
+   └─ ...
+   ```
+
+   Do not keep an extra `TrainingRate-VODKA-native` folder inside `mods`. You can also use VODKA launcher's Mods page "Open folder" button: it opens the correct `mods` folder.
 3. Restart VODKA, make sure **Native mods** on the Mods page is enabled, then start the game.
 
 If a `ViceHook.dll` already exists in `mods` (for example from Kerosene), keep **only one** copy. Do not install the old VISE variant together with the VODKA native version.
