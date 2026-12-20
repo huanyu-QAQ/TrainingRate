@@ -1,0 +1,18 @@
+# Build output
+build/
+*.obj
+*.pdb
+*.ilk
+*.exp
+
+# Release zips are attached to GitHub Releases
+dist/*.zip
+
+# Legacy, unmaintained VISE variant (use the VODKA native build only)
+src/plugin.cpp
+dist/vise/
+vmod_src/
+
+# Runtime-generated state
+TrainingRate.timers.txt
+*.log
